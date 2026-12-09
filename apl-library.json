@@ -1,20 +1,20 @@
 {
-  "name": "fastkml",
-  "package": "fastkml",
-  "version": "1.0.0",
-  "title": "مكتبة fastkml — مكتبة fastkml للغة APL للغة APL",
-  "description": "مكتبة fastkml للغة APL. كلمات عربية للغة APL تلف حزمة fastkml.",
-  "entry": "fastkml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastkml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastkml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastkml"
+ "name": "fastkml",
+ "package": "fastkml",
+ "version": "1.0.0",
+ "title": "مكتبة fastkml للغة APL",
+ "description": "مكتبة fastkml للغة APL. كلمات عربية للغة APL تلف حزمة fastkml.",
+ "entry": "fastkml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastkml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastkml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastkml"
 }
